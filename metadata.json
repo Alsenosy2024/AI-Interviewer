@@ -1,0 +1,7 @@
+{
+  "name": "AI Interviewer",
+  "description": "An intelligent application to generate AI-powered interview assessments. It creates competency-based technical and behavioral questions, and provides an analytical report of the results, highlighting strengths and weaknesses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
